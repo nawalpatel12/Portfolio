@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { HEADER_SOCIALS, RESUME_LINK, ROLES } from '../data/DataSection';
-
+import Photo from "../assets/image.png";
 function SocialIcon({ id }) {
   if (id === 'github') {
     return (
@@ -60,7 +60,7 @@ export default function HeroSection() {
         <p className="eyebrow">Welcome</p>
 
         <h1 id="hero-title">
-          <span className="intro">Hi, I’m</span>
+          <span className="intro">Hi, I'm</span>
           <span className="name">Nawal Kishor Patel</span>
         </h1>
 
@@ -104,7 +104,7 @@ export default function HeroSection() {
 
       <div className="portrait-column">
         <div className="portrait-glow" aria-hidden="true"></div>
-        <img className="portrait" src="#" alt="Nawal Patel" />
+        <img className="portrait" src={Photo} alt="Nawal Patel" />
       </div>
     </section>
   );

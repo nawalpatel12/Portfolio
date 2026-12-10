@@ -1,4 +1,5 @@
 import { ABOUT_CARDS } from '../data/DataSection';
+import Photo from "../assets/image.png";
 
 function InfoIcon({ icon }) {
   switch (icon) {
@@ -35,7 +36,7 @@ export default function AboutSection() {
       <div>
         <p className="eyebrow1">GET TO KNOW ME</p>
         <div className="SDportrait">
-          <img className="portrait" src="#" alt="Nawal Patel" />
+          <img className="portrait" src={Photo} alt="Nawal Patel" />
         </div>
       </div>
 

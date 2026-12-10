@@ -1,4 +1,4 @@
-import { EXPERIENCE } from '../data/DataSection';
+import { EXPERIENCE } from "../data/DataSection";
 
 export default function ExperienceSection() {
   return (
@@ -12,15 +12,33 @@ export default function ExperienceSection() {
           <br />
           <br />
           <p>
-            My professional journey, practical experience,
-            and continuous learning in software development.
+            My professional journey, practical experience, and continuous
+            learning in software development.
           </p>
         </div>
 
         <div className="experience-container">
           <div className="experience-card">
             <div className="experience-top">
-              <div className="experience-icon"></div>
+              <div className="experience-icon">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-6 h-6"
+                  aria-hidden="true"
+                >
+                  <path d="m18 16 4-4-4-4" />
+                  <path d="m6 8-4 4 4 4" />
+                  <path d="m14.5 4-5 16" />
+                </svg>
+              </div>
 
               <div className="experience-status">
                 <span className="status-dot"></span>

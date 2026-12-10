@@ -60,9 +60,8 @@ export const SKILL_GROUPS = [
     summary: 'Designing and implementing backend systems with ASP.NET Core, Node.js, and RESTful APIs.',
     footer: 'API & Database Development',
     skills: [
-      { name: 'ASP.NET Core', logo: 'https://cdn.simpleicons.org/dotnet/512BD4' },
+      { name: 'ASP.NET Core', logo: 'https://cdn.simpleicons.org/aspnetcore/512BD4' },
       { name: 'Node.js', logo: 'https://cdn.simpleicons.org/nodedotjs/339933' },
-      { name: 'RESTful APIs', customApiSvg: true },
       { name: 'MySQL', logo: 'https://cdn.simpleicons.org/mysql/4479A1' },
       { name: 'MongoDB', logo: 'https://cdn.simpleicons.org/mongodb/47A248' },
       { name: 'SQL Server', logo: 'https://cdn.simpleicons.org/microsoftsqlserver/CC2927' },

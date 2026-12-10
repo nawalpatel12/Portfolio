@@ -130,7 +130,7 @@ a {
   width: min(calc(100% - 64px), var(--content-width));
   min-height: calc(100vh - var(--header-height));
   margin: 0 auto;
-  padding: 54px 0 42px;
+  padding: 54px  42px;
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(360px, 0.88fr);
   align-items: center;
