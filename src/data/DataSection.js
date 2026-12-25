@@ -126,21 +126,21 @@ export const EXPERIENCE = {
 
 export const PROJECTS = [
   {
-    id: 'dit-erp',
+    id: 'salesfusion',
     image: '/assets/ditERP.png',
-    alt: 'College Role Based ERP project dashboard',
-    caption: 'College management and role-based operations dashboard',
-    repoUrl: 'https://github.com/singhraj2004610-cmd/Dit-ERP',
-    title: 'College Role Based ERP',
+    alt: 'Salesfusion Marketing Automation',
+    caption: 'Salesfusion Marketing Automation Operations Dashboard',
+    repoUrl: 'https://github.com/nawalpatel12/React',
+    title: 'Salesfusion Marketing Automation',
     description:
-      'A College Role Based ERP System built with ASP.NET Core, React.js, and SQL Server. It includes features for student management, faculty management, and administrative tasks.',
+      'B2B marketing automation and demand generation platform to help businesses attract, nurture, and convert leads into customers',
   },
   {
     id: 'trip-planner',
     image: '/assets/tripplanner.png',
     alt: 'Trip Planner project dashboard',
     caption: 'Trip planning and management dashboard',
-    repoUrl: 'https://github.com/singhraj2004610-cmd/AI_Trip_Planner',
+    repoUrl: 'https://github.com/nawalpatel12/AI_Trip_Plan_Rep',
     title: 'Trip Planner',
     description:
       'A Trip Planning and Management System built for organizing travel itineraries, destinations, and trip workflows.',
